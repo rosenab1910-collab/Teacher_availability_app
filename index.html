@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Faculty Availability System</title>
+    <meta
+      name="description"
+      content="Live faculty availability portal powered by Firebase Realtime Database"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-card">
+        <div class="hero-brand">
+          <div class="logo-placeholder" aria-hidden="true">SFA</div>
+          <div>
+            <p class="eyebrow">College Portal</p>
+            <h1>Smart Faculty Availability System</h1>
+            <p class="hero-copy">
+              Monitor faculty presence in real time through a polished, responsive web interface.
+            </p>
+          </div>
+        </div>
+        <div class="hero-badges" aria-label="Highlights">
+          <span class="hero-badge">Live Updates</span>
+          <span class="hero-badge">Firebase Sync</span>
+          <span class="hero-badge">Mobile Ready</span>
+        </div>
+        <div class="live-clock" id="liveClock" aria-live="polite">Loading time...</div>
+      </header>
+
+      <section class="toolbar-card">
+        <div class="toolbar-row">
+          <label class="search-box" for="searchInput">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search faculty by name"
+              autocomplete="off"
+            />
+          </label>
+          <div class="status-summary" id="statusSummary">Loading faculty data...</div>
+        </div>
+      </section>
+
+      <main class="faculty-grid" id="facultyGrid" aria-live="polite"></main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
